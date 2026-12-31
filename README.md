@@ -1,11 +1,11 @@
 # Whaska-Browser
 A browser that contains everything you need, uses a modern design.Only works from Android 14+.The application is under development, so if there are any bugs, I'll wait for messages about what you're experiencing.Private mode is only partial: cookies remain common.
-Licenses
+#Licenses
 
 The glass effect uses the Backdrop library by Kyant0, under the Apache 2.0 license.
 
 The project also uses the AndroidX / Jetpack Compose libraries, under the Apache 2.0 license.
 The translation uses ML Kit Translation (Google's terms apply). The translations are "Powered by Google Translate". 
-Disclaimer 
+#Disclaimer 
 Whaska is not affiliated with Apple, Google, DuckDuckGo, or any other mentioned services. Names and trademarks belong to their respective owners.
 
