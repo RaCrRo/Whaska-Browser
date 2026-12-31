@@ -5,3 +5,7 @@ Licenses
 The glass effect uses the Backdrop library by Kyant0, under the Apache 2.0 license.
 
 The project also uses the AndroidX / Jetpack Compose libraries, under the Apache 2.0 license.
+The translation uses ML Kit Translation (Google's terms apply). The translations are "Powered by Google Translate". 
+Disclaimer 
+Whaska is not affiliated with Apple, Google, DuckDuckGo, or any other mentioned services. Names and trademarks belong to their respective owners.
+
